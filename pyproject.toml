@@ -1,0 +1,27 @@
+[project]
+name = "purdue-courses"
+version = "0.1.0"
+description = "Look up Purdue instructors, teaching histories, GPA trends, and course sections with open seats using the boiler.tools API."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "StellaSong86", email = "ss7872@columbia.edu" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+docs = [
+    "sphinx>=9.2.0",
+]
