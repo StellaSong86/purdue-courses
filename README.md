@@ -2,9 +2,14 @@
 
 `purdue-courses` is a Python client for the [boiler.tools API](https://boiler.tools/docs/). It helps students find instructors who have taught courses in a Purdue subject and look up which courses each instructor taught in each semester. Students can also explore semester GPA trends and find course sections with open seats. The API does not require a key.
 
+## Project links
+
+- [Documentation on Read the Docs](https://purdue-courses.readthedocs.io/en/latest/)
+- [Version 0.1.0 on TestPyPI](https://test.pypi.org/project/purdue-courses/0.1.0/)
+
 ## Install from source
 
-From the `Final_Project` directory, run:
+From the directory containing `pyproject.toml`, run:
 
 ```bash
 uv sync
